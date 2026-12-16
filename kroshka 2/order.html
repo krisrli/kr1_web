@@ -1,0 +1,81 @@
+<!doctype html>
+<html lang="ru">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Заказ — Крошка</title>
+  <link rel="icon" href="images/mark.png">
+  <link rel="stylesheet" href="style.css">
+  <script src="date.js" defer></script>
+</head>
+<body id="top">
+  <header class="site-header">
+    <div class="wrap header-inner">
+      <a class="brand" href="index.html">
+        <img src="images/mark.png" width="30" height="30" alt="">
+        <span>Крошка</span>
+      </a>
+      <nav class="main-nav" aria-label="Основное меню">
+      <a href="index.html">Главная</a>
+      <a href="catalog.html">Каталог</a>
+      <a href="delivery.html#sets">Наборы</a>
+      <a href="order.html" aria-current="page">Заказ</a>
+      <a href="contacts.html">Контакты</a>
+
+      </nav>
+    </div>
+    <div class="study-bar">
+      <nav class="wrap study-nav" aria-label="Учебные задания">
+      <a href="passport-dom.html">Считывание DOM</a>
+      <a href="passport-latin.html">Кириллица и латиница</a>
+      <a href="algorithm.html">Алгоритмическая задача</a>
+      <a href="https://ru.wikipedia.org/wiki/Капкейк" target="_blank" rel="noopener noreferrer">О капкейках</a>
+      </nav>
+    </div>
+  </header>
+  <main class="wrap">
+    <h1>Форма заказа капкейков</h1>
+    <nav class="section-links" aria-label="На этой странице">
+      <a href="#order">Заказ</a>
+      <a href="#send">Получение</a>
+      <a href="#top">К началу</a>
+    </nav>
+    <form id="order-form" action="https://httpbin.org/post" method="post" target="_blank" rel="noopener noreferrer">
+      <input type="hidden" name="order_source" value="kroshka_site">
+      <fieldset id="order">
+        <legend>Данные заказа</legend>
+        <div class="form-grid">
+          <label>Имя получателя<input type="text" name="customer_name" value="Кристина" required></label>
+          <label>Капкейк
+            <select name="cupcake_flavor">
+              <option value="berry">Малиновое облако</option>
+              <option value="choco">Шоколадная любовь</option>
+              <option value="vanilla">Ванильная нежность</option>
+              <option value="pistachio">Фисташковый поцелуй</option>
+              <option value="cherry">Вишнёвый бархат</option>
+              <option value="caramel">Солёная карамель</option>
+            </select>
+          </label>
+          <label>Количество<input type="number" name="quantity" min="1" value="6" required></label>
+          <label>Тестовый код<input type="password" name="demo_order_code" value="1234" autocomplete="off" required></label>
+        </div>
+      </fieldset>
+      <fieldset id="send">
+        <legend>Получение</legend>
+        <div class="form-grid">
+          <label>Дата получения<input type="date" name="pickup_date" value="2026-12-14" data-today required></label>
+          <div>
+            <label><input type="radio" name="delivery_method" value="pickup" checked> Самовывоз</label>
+            <label><input type="radio" name="delivery_method" value="courier"> Курьер</label>
+            <label><input type="checkbox" name="gift_wrap" value="yes" checked> Подарочная упаковка</label>
+          </div>
+        </div>
+      </fieldset>
+      <button type="submit">Отправить заказ</button>
+    </form>
+  </main>
+  <footer class="site-footer">
+    <div class="wrap">Крошка · Румянцева Кристина · 25НДИЗ-1</div>
+  </footer>
+</body>
+</html>

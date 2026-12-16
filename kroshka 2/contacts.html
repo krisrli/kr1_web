@@ -1,0 +1,68 @@
+<!doctype html>
+<html lang="ru">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Контакты — Крошка</title>
+  <link rel="icon" href="images/mark.png">
+  <link rel="stylesheet" href="style.css">
+  <script src="date.js" defer></script>
+</head>
+<body id="top">
+  <header class="site-header">
+    <div class="wrap header-inner">
+      <a class="brand" href="index.html">
+        <img src="images/mark.png" width="30" height="30" alt="">
+        <span>Крошка</span>
+      </a>
+      <nav class="main-nav" aria-label="Основное меню">
+      <a href="index.html">Главная</a>
+      <a href="catalog.html">Каталог</a>
+      <a href="delivery.html#sets">Наборы</a>
+      <a href="order.html">Заказ</a>
+      <a href="contacts.html" aria-current="page">Контакты</a>
+
+      </nav>
+    </div>
+    <div class="study-bar">
+      <nav class="wrap study-nav" aria-label="Учебные задания">
+      <a href="passport-dom.html">Считывание DOM</a>
+      <a href="passport-latin.html">Кириллица и латиница</a>
+      <a href="algorithm.html">Алгоритмическая задача</a>
+      <a href="https://ru.wikipedia.org/wiki/Капкейк" target="_blank" rel="noopener noreferrer">О капкейках</a>
+      </nav>
+    </div>
+  </header>
+  <main class="wrap">
+    <h1>Контактная форма</h1>
+    <nav class="section-links" aria-label="На этой странице">
+      <a href="#author">Данные студента</a>
+      <a href="#contact">Контакты</a>
+      <a href="#top">К началу</a>
+    </nav>
+    <form action="https://httpbin.org/post" method="post" target="_blank" rel="noopener noreferrer">
+      <p>Для проверки используйте тестовые данные.</p>
+      <fieldset id="author">
+        <legend>Данные студента</legend>
+        <div class="form-grid">
+          <label>Фамилия<input type="text" name="surname" value="Иванова" required></label>
+          <label>Имя<input type="text" name="first_name" value="Анна" required></label>
+          <label>Группа<input type="text" name="student_group" value="25НДИЗ-1" required></label>
+        </div>
+      </fieldset>
+      <fieldset id="contact">
+        <legend>Контакты</legend>
+        <div class="form-grid">
+          <label>Мобильный телефон<input type="tel" name="mobile_phone" value="+7 900 000-00-00" required></label>
+          <label>Электронная почта<input type="email" name="email" value="anna@example.com" required></label>
+          <label>Дата отправки<input type="date" name="message_date" value="2026-12-14" data-today required></label>
+        </div>
+      </fieldset>
+      <button type="submit">Отправить контакты</button>
+    </form>
+  </main>
+  <footer class="site-footer">
+    <div class="wrap">Крошка · Румянцева Кристина · 25НДИЗ-1</div>
+  </footer>
+</body>
+</html>
