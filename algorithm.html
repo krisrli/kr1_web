@@ -1,0 +1,65 @@
+<!doctype html>
+<html lang="ru">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Решение алгоритмической задачи — Крошка</title>
+  <link rel="icon" href="images/mark.png">
+  <link rel="stylesheet" href="style.css">
+  <script src="task.js" defer></script>
+</head>
+<body id="top">
+  <header class="site-header">
+    <div class="wrap header-inner">
+      <a class="brand" href="index.html">
+        <img src="images/mark.png" width="30" height="30" alt="">
+        <span>Крошка</span>
+      </a>
+      <nav class="main-nav" aria-label="Основное меню">
+      <a href="index.html">Главная</a>
+      <a href="catalog.html">Каталог</a>
+      <a href="delivery.html#sets">Наборы</a>
+      <a href="order.html">Заказ</a>
+      <a href="contacts.html">Контакты</a>
+
+      </nav>
+    </div>
+    <div class="study-bar">
+      <nav class="wrap study-nav" aria-label="Учебные задания">
+      <a href="passport-dom.html">Считывание DOM</a>
+      <a href="passport-latin.html">Кириллица и латиница</a>
+      <a href="algorithm.html" aria-current="page">Алгоритмическая задача</a>
+      <a href="https://ru.wikipedia.org/wiki/Капкейк" target="_blank" rel="noopener noreferrer">О капкейках</a>
+      </nav>
+    </div>
+  </header>
+  <main class="wrap">
+
+    <h1>Решение алгоритмической задачи</h1>
+    <nav class="section-links" aria-label="На этой странице"><a href="#condition">Условие</a><a href="#solution">Решение</a><a href="#top">К началу</a></nav>
+    <section id="condition">
+      <h2>Задача № 1014</h2>
+      <p>Даны положительные числа a, b, c, d. Поместится ли прямоугольник со сторонами a и b в прямоугольник со сторонами c и d, если его стороны параллельны или перпендикулярны сторонам внешнего прямоугольника?</p>
+    </section>
+    <section id="solution">
+      <form id="algorithm-form" action="https://httpbin.org/post" method="post" target="_blank" rel="noopener noreferrer">
+        <h2>Стороны прямоугольников</h2>
+        <input type="hidden" name="task_number" value="1014">
+        <input type="hidden" name="problem" value="Даны положительные числа a, b, c, d. Поместится ли прямоугольник со сторонами a и b в прямоугольник со сторонами c и d, если его стороны параллельны или перпендикулярны сторонам внешнего прямоугольника?">
+        <input type="hidden" name="result" id="algorithm-result">
+        <div class="form-grid">
+          <label>Внутренний, сторона a<input type="number" name="a" step="any" value="4" required></label>
+          <label>Внутренний, сторона b<input type="number" name="b" step="any" value="2" required></label>
+          <label>Внешний, сторона c<input type="number" name="c" step="any" value="3" required></label>
+          <label>Внешний, сторона d<input type="number" name="d" step="any" value="5" required></label>
+        </div>
+        <p class="total">Результат <output id="answer" aria-live="polite">Нажмите «Решить»</output></p>
+        <div class="actions"><button type="button" id="solve">Решить</button><button type="submit">Отправить решение</button></div>
+      </form>
+    </section>
+  </main>
+  <footer class="site-footer">
+    <div class="wrap">Крошка · Румянцева Кристина · 25НДИЗ-1</div>
+  </footer>
+</body>
+</html>
